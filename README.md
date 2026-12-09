@@ -28,19 +28,29 @@ REST API Express.js + Sequelize (PostgreSQL / Supabase) dengan autentikasi JWT y
 ## Screenshot Pengujian API di Postman (URL Vercel)
 
 ### 1. Register (`POST https://122-api-deployment.vercel.app/api/register`)
-<!-- Tambahkan screenshot Postman Register di sini -->
+
+![Postman Register](./screenshots/postman-register.png)
 
 ### 2. Login (`POST https://122-api-deployment.vercel.app/api/login`)
-<!-- Tambahkan screenshot Postman Login di sini -->
+
+![Postman Login](./screenshots/postman-login.png)
 
 ### 3. Get All Komik (`GET https://122-api-deployment.vercel.app/api/komik`)
-<!-- Tambahkan screenshot Postman Get All Komik di sini -->
+
+![Postman Get All Komik](./screenshots/postman-get-komik.png)
 
 ### 4. Create Komik (`POST https://122-api-deployment.vercel.app/api/komik`)
-<!-- Tambahkan screenshot Postman Create Komik di sini -->
 
-### 5. Update Komik (`PUT https://122-api-deployment.vercel.app/api/komik/:id`)
-<!-- Tambahkan screenshot Postman Update Komik di sini -->
+![Postman Create Komik](./screenshots/postman-create-komik.png)
 
-### 6. Delete Komik (`DELETE https://122-api-deployment.vercel.app/api/komik/:id`)
-<!-- Tambahkan screenshot Postman Delete Komik di sini -->
+### 5. Get Komik by ID (`GET https://122-api-deployment.vercel.app/api/komik/3`)
+
+![Postman Get Komik by ID](./screenshots/postman-get-komik-by-id.png)
+
+### 6. Update Komik (`PUT https://122-api-deployment.vercel.app/api/komik/3`)
+
+![Postman Update Komik](./screenshots/postman-update-komik.png)
+
+### 7. Delete Komik (`DELETE https://122-api-deployment.vercel.app/api/komik/3`)
+
+![Postman Delete Komik](./screenshots/postman-delete-komik.png)
